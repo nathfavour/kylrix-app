@@ -1,0 +1,6 @@
+{
+  "name": "Kylrix Workspace",
+  "description": "High-fidelity modern workspace layout, platform simulator, and systems monitor for Kylrix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
